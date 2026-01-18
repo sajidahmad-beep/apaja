@@ -24,7 +24,7 @@ local Config = {
         Speed = 100
     },
     Webhook = {
-        URL = "YOUR_DISCORD_WEBHOOK_HERE",
+        URL = "https://discord.com/api/webhooks/1462498289919328429/h287uS9Bg5hBd3IP5uJNr2d4SKVeWGegQoueSZqTAPZXaQ0aQtnPUw59n9LHZ4d-cfwW",
         Enabled = true,
         Settings = {
             ["Mythic"] = true,
@@ -289,3 +289,4 @@ return {
     Webhook = Webhook,
     Fishing = Fishing
 }
+
